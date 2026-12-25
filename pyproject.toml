@@ -102,6 +102,9 @@ exclude = [
 
 [tool.uv]
 default-groups = ["dev", "pre-commit", "tests", "typing"]
+constraint-dependencies = [
+    "docutils>=0.23.1", # lockwright: GHSA-c3cf-rq9c-2hg9, GHSA-v94f-35v7-v735
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
